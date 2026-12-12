@@ -17,8 +17,8 @@
    kunci.
    ===================================================================== */
 
-window.SB_URL = 'https://XXXXXXXX.supabase.co';
-window.SB_KEY = 'GANTI_DENGAN_PUBLISHABLE_KEY';
+window.SB_URL = 'https://erajsnvvlqbnkqrszosv.supabase.co';
+window.SB_KEY = 'sb_publishable_d4gmqVz7eMofrcuOwt_4AA_6-U9l_5x';
 
 /* =====================================================================
    2. ALAMAT PROFIL LUAR
@@ -55,7 +55,7 @@ window.PROFIL_ORCID  = 'https://orcid.org/';
                   ALLOWED_EXT di Script Properties.
                   Usulan Claude 2026-10-09, menunggu keputusan pemilik.
    --------------------------------------------------------------------- */
-window.UPLOAD_URL    = '';
+window.UPLOAD_URL    = 'https://script.google.com/macros/s/AKfycbwXmKyaVB4iQT47FcFzagwPXpCpWN7BUY8mH59qj72NwBt3HBQvHXuKeh7p3XENOw_lmA/exec';
 window.UPLOAD_MAX_MB = 20;
 window.UPLOAD_EXT    = 'pdf,jpg,jpeg,png,docx,xlsx';
 
@@ -70,7 +70,7 @@ window.UPLOAD_EXT    = 'pdf,jpg,jpeg,png,docx,xlsx';
    Modul yang mati hilang dari menu, Monitoring, dan Panduan; datanya
    (bila ada) tidak dihapus dan tampil lagi bila modulnya dinyalakan.
    ===================================================================== */
-window.FITUR_MATI = [];
+window.FITUR_MATI = ['rapat', 'hibah', 'kalender', 'pengingat', 'kepakaran', 'sdgs', 'kemahasiswaan', 'jadwal', 'kabar', 'profil_prodi', 'publik', 'operasional'];
 /* =====================================================================
    Kode nama kelas (Penyusunan kelas, kelas.js usulNamaKelas)
    -------------------------------------------------------------------
